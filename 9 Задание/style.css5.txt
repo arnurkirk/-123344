@@ -1,0 +1,109 @@
+/* =====================================
+   1. Основные настройки
+===================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 15px;
+    font-family: Arial, sans-serif;
+    background: #f1f4f9;
+    color: #222;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    color: #263b60;
+}
+
+h2 {
+    color: #344d73;
+    font-size: 21px;
+}
+
+.section {
+    background: white;
+    padding: 22px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+label {
+    display: block;
+    margin: 12px 0 6px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #cbd3df;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+button {
+    padding: 11px 17px;
+    margin-top: 14px;
+    border: none;
+    border-radius: 7px;
+    background: #315b9a;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #244675;
+}
+
+.result {
+    margin-top: 15px;
+    padding: 13px;
+    background: #f3f6fb;
+    border-radius: 7px;
+    line-height: 1.6;
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+}
+
+.student-card {
+    padding: 15px;
+    margin-top: 12px;
+    border: 1px solid #d8e0eb;
+    border-radius: 8px;
+    background: #fafcff;
+}
+
+.student-card p {
+    margin: 7px 0;
+}
+
+.student-card button {
+    margin-top: 8px;
+}
+
+#studentList {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 12px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px 10px;
+    }
+
+    .section {
+        padding: 15px;
+    }
+}

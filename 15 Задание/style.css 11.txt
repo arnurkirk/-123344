@@ -1,0 +1,246 @@
+/* =====================================
+   1. Основные настройки
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f2f5;
+    color: #222;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* =====================================
+   2. Заголовок
+===================================== */
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #263b68;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #666;
+}
+
+/* =====================================
+   3. Панели
+===================================== */
+
+.panel {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+.panel h2 {
+    color: #263b68;
+    margin-bottom: 20px;
+}
+
+.panel h3 {
+    margin: 20px 0 12px;
+}
+
+/* =====================================
+   4. Кнопки
+===================================== */
+
+button {
+    background: #3156a3;
+    color: white;
+    border: none;
+    padding: 11px 16px;
+    border-radius: 7px;
+    cursor: pointer;
+    margin: 5px 5px 5px 0;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #203d7b;
+}
+
+.delete-button {
+    background: #c62828;
+}
+
+.delete-button:hover {
+    background: #991b1b;
+}
+
+.edit-button {
+    background: #d18a19;
+}
+
+.edit-button:hover {
+    background: #a66a0c;
+}
+
+/* =====================================
+   5. Формы
+===================================== */
+
+form {
+    margin-top: 20px;
+}
+
+input {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+input:focus {
+    outline: 2px solid #3156a3;
+    border-color: transparent;
+}
+
+/* =====================================
+   6. Сообщения
+===================================== */
+
+#message {
+    background: #edf3ff;
+    color: #263b68;
+    padding: 12px;
+    margin-top: 18px;
+    border-radius: 7px;
+}
+
+#message.success {
+    background: #e8f7ed;
+    color: #18733a;
+}
+
+#message.error {
+    background: #ffeaea;
+    color: #b42318;
+}
+
+/* =====================================
+   7. Карточки студентов
+===================================== */
+
+.student-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 18px;
+}
+
+.student-card {
+    background: white;
+    border: 1px solid #ddd;
+    border-left: 5px solid #3156a3;
+    border-radius: 9px;
+    padding: 18px;
+}
+
+.student-card h3 {
+    color: #263b68;
+    margin: 0 0 12px;
+}
+
+.student-card p {
+    margin: 8px 0;
+    overflow-wrap: anywhere;
+}
+
+/* =====================================
+   8. Диагностика
+===================================== */
+
+.diagnostics {
+    background: #fdfdfd;
+}
+
+.diagnostic-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.diagnostic-item strong {
+    color: #3156a3;
+    text-align: right;
+}
+
+#stateHistory {
+    margin: 12px 0 0 20px;
+    color: #555;
+}
+
+#stateHistory li {
+    padding: 5px 0;
+}
+
+/* =====================================
+   9. Прогресс загрузки
+===================================== */
+
+progress {
+    width: 100%;
+    height: 18px;
+    margin: 10px 0;
+    accent-color: #3156a3;
+}
+
+#progressText {
+    color: #666;
+    font-size: 14px;
+}
+
+/* =====================================
+   10. Подробная информация
+===================================== */
+
+#studentDetails p {
+    margin: 10px 0;
+    line-height: 1.5;
+}
+
+/* =====================================
+   11. Адаптация
+===================================== */
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px 10px;
+    }
+
+    .panel {
+        padding: 18px;
+    }
+
+    .diagnostic-item {
+        flex-direction: column;
+    }
+
+    .diagnostic-item strong {
+        text-align: left;
+    }
+}

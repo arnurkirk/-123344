@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Электронный журнал — Promise</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Электронный журнал</h1>
+            <p>Асинхронная загрузка данных с использованием Promise</p>
+        </header>
+
+        <!-- =====================================
+             1. Управление загрузкой
+        ====================================== -->
+
+        <section class="panel">
+            <h2>Управление данными</h2>
+
+            <div class="buttons">
+                <button id="loadButton">Загрузить все данные</button>
+                <button id="retryButton" hidden>Повторить загрузку</button>
+            </div>
+
+            <p id="loadingStatus" class="status">
+                Ожидание загрузки...
+            </p>
+
+            <p id="errorMessage"></p>
+
+            <p id="attemptInfo">Попытка: 0</p>
+        </section>
+
+        <!-- =====================================
+             2. Статусы трёх запросов
+        ====================================== -->
+
+        <section class="panel">
+            <h2>Состояние запросов</h2>
+
+            <div class="status-grid">
+
+                <div class="status-card">
+                    <h3>Студенты</h3>
+                    <p id="usersStatus" class="status">Ожидание</p>
+                </div>
+
+                <div class="status-card">
+                    <h3>Материалы</h3>
+                    <p id="postsStatus" class="status">Ожидание</p>
+                </div>
+
+                <div class="status-card">
+                    <h3>Задания</h3>
+                    <p id="todosStatus" class="status">Ожидание</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- =====================================
+             3. Проверка собственного Promise
+        ====================================== -->
+
+        <section class="panel">
+            <h2>Проверка Promise</h2>
+
+            <button id="connectionButton">
+                Проверить подключение
+            </button>
+
+            <button id="stateButton">
+                Проверить состояние сервера
+            </button>
+
+            <p id="promiseResult">
+                Результат появится здесь.
+            </p>
+        </section>
+
+        <!-- =====================================
+             4. Список студентов
+        ====================================== -->
+
+        <section class="panel">
+            <h2>Студенты</h2>
+
+            <div id="studentList" class="data-list"></div>
+        </section>
+
+        <!-- =====================================
+             5. Учебные материалы
+        ====================================== -->
+
+        <section class="panel">
+            <h2>Учебные материалы</h2>
+
+            <div id="materialsList" class="data-list"></div>
+        </section>
+
+        <!-- =====================================
+             6. Список заданий
+        ====================================== -->
+
+        <section class="panel">
+            <h2>Учебные задания</h2>
+
+            <div id="tasksList" class="data-list"></div>
+        </section>
+
+        <!-- =====================================
+             7. Демонстрация Promise.allSettled
+        ====================================== -->
+
+        <section class="panel">
+            <h2>Независимая обработка запросов</h2>
+
+            <button id="settledButton">
+                Проверить Promise.allSettled()
+            </button>
+
+            <div id="settledResult"></div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

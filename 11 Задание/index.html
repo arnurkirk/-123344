@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Электронный журнал — отладка</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Электронный журнал</h1>
+
+        <!-- =====================================
+             1. Список студентов
+        ====================================== -->
+
+        <section class="section">
+            <h2>Список студентов</h2>
+
+            <button id="showButton">
+                Показать студентов
+            </button>
+
+            <div id="studentList"></div>
+        </section>
+
+
+        <!-- =====================================
+             2. Расчёт среднего балла
+        ====================================== -->
+
+        <section class="section">
+            <h2>Средний балл</h2>
+
+            <button id="averageButton">
+                Рассчитать средний балл
+            </button>
+
+            <button id="bestButton">
+                Найти лучшую оценку
+            </button>
+
+            <div id="result" class="result">
+                Здесь появятся результаты.
+            </div>
+        </section>
+
+
+        <!-- =====================================
+             3. Добавление студента
+        ====================================== -->
+
+        <section class="section">
+            <h2>Добавить студента</h2>
+
+            <label for="studentName">Имя студента</label>
+            <input
+                type="text"
+                id="studentName"
+                placeholder="Введите имя"
+            >
+
+            <label for="studentGrade">Оценка</label>
+            <input
+                type="number"
+                id="studentGrade"
+                placeholder="От 0 до 100"
+            >
+
+            <button id="addButton">
+                Добавить студента
+            </button>
+        </section>
+
+
+        <!-- =====================================
+             4. Поиск студента
+        ====================================== -->
+
+        <section class="section">
+            <h2>Поиск студента</h2>
+
+            <label for="searchInput">Введите имя</label>
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Например: Мария"
+            >
+
+            <button id="searchButton">
+                Найти студента
+            </button>
+        </section>
+
+
+        <!-- =====================================
+             5. Сообщения программы
+        ====================================== -->
+
+        <section class="section">
+            <h2>Сообщения</h2>
+
+            <div id="notification" class="result">
+                Программа готова к работе.
+            </div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

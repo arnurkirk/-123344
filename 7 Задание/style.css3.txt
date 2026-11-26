@@ -1,0 +1,105 @@
+
+/* =====================================
+   1. Основное оформление
+===================================== */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f7;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+h1 {
+    text-align: center;
+    color: #263238;
+}
+
+h2 {
+    color: #37474f;
+    margin-top: 30px;
+}
+
+/* =====================================
+   2. Поля и кнопки
+===================================== */
+
+input,
+select,
+button {
+    padding: 10px;
+    margin: 5px;
+    font-size: 14px;
+    border: 1px solid #b0bec5;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #1976d2;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0d47a1;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #1976d2;
+}
+
+/* =====================================
+   3. Таблица
+===================================== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th,
+td {
+    border: 1px solid #cfd8dc;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #e3f2fd;
+}
+
+tr:nth-child(even) {
+    background-color: #f5f5f5;
+}
+
+/* =====================================
+   4. Блоки результатов
+===================================== */
+
+#notification,
+#searchResult,
+#sliceResult,
+#statistics,
+#messages {
+    margin-top: 15px;
+    padding: 12px;
+    background-color: #e3f2fd;
+    border-radius: 5px;
+    line-height: 1.7;
+}
+
+#notification {
+    font-weight: bold;
+}

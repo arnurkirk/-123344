@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Система оценки успеваемости</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: auto;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        .student-card {
+            background-color: white;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        input {
+            display: block;
+            width: 95%;
+            padding: 10px;
+            margin: 10px 0 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #333;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #555;
+        }
+
+        h2 {
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 8px;
+        }
+
+        p {
+            font-size: 16px;
+        }
+
+        .error {
+            color: red;
+            font-weight: bold;
+        }
+
+        .success {
+            color: green;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Система оценки успеваемости</h1>
+
+        <div class="student-card">
+
+            <h2>Введите данные студента</h2>
+
+            <label>Имя студента:</label>
+            <input type="text" id="studentName" placeholder="Введите имя">
+
+            <label>Оценка за первое задание:</label>
+            <input type="number" id="grade1" placeholder="От 0 до 100">
+
+            <label>Оценка за второе задание:</label>
+            <input type="number" id="grade2" placeholder="От 0 до 100">
+
+            <label>Оценка за третье задание:</label>
+            <input type="number" id="grade3" placeholder="От 0 до 100">
+
+            <label>Количество выполненных заданий:</label>
+            <input type="number" id="completedTasks" placeholder="От 0 до 10">
+
+            <button id="checkButton">Проверить успеваемость</button>
+
+        </div>
+
+        <div id="result"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

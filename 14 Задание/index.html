@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Электронный журнал — BOM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 id="pageTitle">Электронный журнал успеваемости</h1>
+
+    <!-- Начало работы -->
+    <section class="panel">
+        <h2>Управление журналом</h2>
+
+        <button id="startButton" type="button">Начать работу</button>
+        <button id="clearButton" type="button">Очистить журнал</button>
+        <button id="helpButton" type="button">Открыть справку</button>
+        <button id="backButton" type="button">Назад</button>
+        <button id="forwardButton" type="button">Вперёд</button>
+        <button id="reloadButton" type="button">Обновить страницу</button>
+    </section>
+
+    <!-- Добавление студентов -->
+    <section class="panel">
+        <h2>Добавить студента</h2>
+
+        <div id="controls">
+            <input id="studentName" type="text" placeholder="Имя студента">
+
+            <input id="studentGrade" type="number" placeholder="Оценка">
+
+            <button id="addStudent" type="button">Добавить</button>
+        </div>
+    </section>
+
+    <!-- Список студентов -->
+    <section class="panel">
+        <h2>Список студентов</h2>
+
+        <div id="studentList"></div>
+
+        <p id="statistics"></p>
+    </section>
+
+    <!-- Информация об окне -->
+    <section class="panel">
+        <h2>Информация об окне браузера</h2>
+        <div id="windowInfo"></div>
+    </section>
+
+    <!-- Информация об устройстве -->
+    <section class="panel">
+        <h2>Информация об устройстве и браузере</h2>
+        <div id="deviceInfo"></div>
+    </section>
+
+    <!-- Адрес страницы -->
+    <section class="panel">
+        <h2>Адрес текущей страницы</h2>
+        <div id="locationInfo"></div>
+    </section>
+
+    <!-- История браузера -->
+    <section class="panel">
+        <h2>История браузера</h2>
+        <div id="historyInfo"></div>
+    </section>
+
+    <!-- Уведомления -->
+    <section class="panel">
+        <h2>Уведомления</h2>
+
+        <div id="notification"></div>
+
+        <button id="cancelNotification" type="button">
+            Отменить скрытие уведомления
+        </button>
+    </section>
+
+    <!-- Таймер продолжительности работы -->
+    <section class="panel">
+        <h2>Время работы в журнале</h2>
+
+        <p id="sessionTime">00:00</p>
+
+        <button id="stopTimer" type="button">Остановить таймер</button>
+
+        <button id="continueTimer" type="button">Продолжить</button>
+    </section>
+
+    <!-- Обратный отсчёт -->
+    <section class="panel">
+        <h2>Обратный отсчёт</h2>
+
+        <p id="timer">05:00</p>
+
+        <button id="startCountdown" type="button">
+            Запустить отсчёт
+        </button>
+
+        <button id="stopCountdown" type="button">
+            Остановить отсчёт
+        </button>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

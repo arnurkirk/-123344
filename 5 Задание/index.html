@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Электронный журнал успеваемости</title>
+</head>
+<body>
+
+    <h1>Электронный журнал успеваемости</h1>
+
+    <h2>Список студентов</h2>
+    <button id="showButton">Показать студентов</button>
+    <div id="studentList"></div>
+
+    <h2>Статистика группы</h2>
+    <button id="averageButton">Рассчитать средний балл</button>
+    <div id="statistics"></div>
+
+    <h2>Поиск студента</h2>
+    <input type="text" id="searchInput" placeholder="Введите имя студента">
+    <button id="searchButton">Найти студента</button>
+    <div id="searchResult"></div>
+
+    <h2>Изменение оценки</h2>
+    <input type="number" id="studentNumber" placeholder="Номер студента от 1 до 8">
+    <input type="number" id="gradeInput" placeholder="Новая оценка от 0 до 100">
+    <button id="updateButton">Изменить оценку</button>
+
+    <h2>Рекомендации</h2>
+    <button id="recommendationButton">Показать рекомендации</button>
+    <div id="recommendation"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

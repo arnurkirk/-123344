@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Электронный журнал успеваемости</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Электронный журнал успеваемости</h1>
+
+        <h2>Добавление студента</h2>
+
+        <form id="studentForm">
+            <input
+                type="text"
+                id="studentName"
+                placeholder="Имя студента"
+            >
+
+            <input
+                type="number"
+                id="studentGrade"
+                placeholder="Оценка от 0 до 100"
+                min="0"
+                max="100"
+            >
+
+            <button type="submit" id="addButton">
+                Добавить студента
+            </button>
+        </form>
+
+        <h2>Управление журналом</h2>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Поиск студента..."
+        >
+
+        <select id="filterSelect">
+            <option value="all">Все студенты</option>
+            <option value="excellent">Отличники (90–100)</option>
+            <option value="good">Хорошисты (75–89)</option>
+            <option value="satisfactory">Удовлетворительно (50–74)</option>
+            <option value="failed">Не сдали (ниже 50)</option>
+        </select>
+
+        <button type="button" id="sortButton">
+            Сортировать по оценке
+        </button>
+
+        <h2>Список студентов</h2>
+
+        <div id="notification"></div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>№</th>
+                    <th>Имя</th>
+                    <th>Оценка</th>
+                    <th>Действия</th>
+                </tr>
+            </thead>
+
+            <tbody id="studentTable"></tbody>
+        </table>
+
+        <h2>Статистика</h2>
+        <div id="statistics"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

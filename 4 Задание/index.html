@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Электронный журнал успеваемости</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        .student-card {
+            background-color: white;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        button {
+            padding: 10px 15px;
+            margin: 5px;
+            background-color: #333;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #555;
+        }
+
+        input {
+            padding: 10px;
+            margin: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            padding: 12px;
+            border: 1px solid #ddd;
+            text-align: left;
+        }
+
+        th {
+            background-color: #333;
+            color: white;
+        }
+
+        .success {
+            color: green;
+            font-weight: bold;
+        }
+
+        .error {
+            color: red;
+            font-weight: bold;
+        }
+
+        p {
+            font-size: 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Электронный журнал успеваемости</h1>
+
+        <!-- Кнопки управления журналом -->
+
+        <div class="student-card">
+
+            <h2>Управление журналом</h2>
+
+            <button id="showButton">Показать журнал</button>
+
+            <button id="statsButton">Рассчитать статистику</button>
+
+        </div>
+
+
+        <!-- Список всех студентов -->
+
+        <div class="student-card">
+
+            <h2>Список студентов</h2>
+
+            <div id="studentList"></div>
+
+        </div>
+
+
+        <!-- Общая статистика группы -->
+
+        <div class="student-card">
+
+            <h2>Общая статистика</h2>
+
+            <div id="statistics"></div>
+
+        </div>
+
+
+        <!-- Поиск студента -->
+
+        <div class="student-card">
+
+            <h2>Поиск студента</h2>
+
+            <input
+                type="number"
+                id="studentNumber"
+                placeholder="Введите номер студента"
+            >
+
+            <button id="searchButton">Найти студента</button>
+
+            <div id="searchResult"></div>
+
+        </div>
+
+
+        <!-- Первый студент с неудовлетворительной оценкой -->
+
+        <div class="student-card">
+
+            <h2>Первая неудовлетворительная оценка</h2>
+
+            <div id="firstFailed"></div>
+
+        </div>
+
+
+        <!-- Студенты, успешно сдавшие предмет -->
+
+        <div class="student-card">
+
+            <h2>Студенты, сдавшие предмет</h2>
+
+            <div id="passedStudents"></div>
+
+        </div>
+
+
+        <!-- Исправление оценки -->
+
+        <div class="student-card">
+
+            <h2>Исправление оценки</h2>
+
+            <p>Нажмите кнопку, чтобы исправить первую неудовлетворительную оценку.</p>
+
+            <button id="correctButton">Исправить оценку</button>
+
+            <div id="correctionResult"></div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

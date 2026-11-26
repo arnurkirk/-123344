@@ -1,0 +1,128 @@
+/* =====================================
+   1. Основные настройки
+===================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 15px;
+    font-family: Arial, sans-serif;
+    background: #f1f4f9;
+    color: #222;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    color: #263b60;
+}
+
+h2 {
+    color: #344d73;
+    font-size: 21px;
+    margin-top: 0;
+}
+
+/* =====================================
+   2. Секции
+===================================== */
+
+.section {
+    background: white;
+    padding: 22px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+/* =====================================
+   3. Поля ввода
+===================================== */
+
+label {
+    display: block;
+    margin: 12px 0 6px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #cbd3df;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+/* =====================================
+   4. Кнопки
+===================================== */
+
+button {
+    padding: 11px 17px;
+    margin: 10px 5px 5px 0;
+    border: none;
+    border-radius: 7px;
+    background: #315b9a;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #244675;
+}
+
+/* =====================================
+   5. Список студентов
+===================================== */
+
+.student-card {
+    padding: 13px;
+    margin-top: 10px;
+    background: #f7f9fc;
+    border: 1px solid #d8e0eb;
+    border-radius: 8px;
+}
+
+.student-card p {
+    margin: 6px 0;
+}
+
+/* =====================================
+   6. Результаты
+===================================== */
+
+.result {
+    margin-top: 15px;
+    padding: 14px;
+    background: #f3f6fb;
+    border-radius: 7px;
+    line-height: 1.6;
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+}
+
+/* =====================================
+   7. Адаптация
+===================================== */
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px 10px;
+    }
+
+    .section {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}

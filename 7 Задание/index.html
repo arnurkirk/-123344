@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Электронный журнал студентов</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Электронный журнал студентов</h1>
+
+        <h2>Добавление студента</h2>
+
+        <input type="text" id="studentName" placeholder="Имя студента">
+        <input type="number" id="studentGrade" placeholder="Оценка от 0 до 100">
+
+        <button id="addEndButton">Добавить в конец</button>
+        <button id="addStartButton">Добавить в начало</button>
+
+        <h2>Удаление студентов</h2>
+
+        <button id="removeLastButton">Удалить последнего</button>
+        <button id="removeFirstButton">Удалить первого</button>
+
+        <h2>Изменение и удаление выбранного студента</h2>
+
+        <input type="number" id="studentNumber" placeholder="Номер студента">
+
+        <input type="text" id="newName" placeholder="Новое имя">
+        <input type="number" id="newGrade" placeholder="Новая оценка">
+
+        <button id="deleteSelectedButton">Удалить выбранного</button>
+        <button id="replaceButton">Заменить данные</button>
+
+        <h2>Поиск студента</h2>
+
+        <input type="text" id="searchInput" placeholder="Введите имя">
+
+        <button id="searchButton">Найти студента</button>
+
+        <div id="searchResult"></div>
+
+        <h2>Сортировка</h2>
+
+        <button id="sortButton">Сортировать по алфавиту</button>
+        <button id="reverseButton">Обратный порядок</button>
+        <button id="showAllButton">Показать всех</button>
+
+        <h2>Просмотр части массива</h2>
+
+        <button id="firstThreeButton">Показать первых трёх</button>
+        <button id="lastThreeButton">Показать последних трёх</button>
+
+        <div id="sliceResult"></div>
+
+        <h2>Фильтрация студентов</h2>
+
+        <select id="filterSelect">
+            <option value="all">Все студенты</option>
+            <option value="excellent">Отличники (90–100)</option>
+            <option value="good">Хорошисты (75–89)</option>
+            <option value="satisfactory">Удовлетворительно (50–74)</option>
+            <option value="failed">Не сдали (ниже 50)</option>
+        </select>
+
+        <h2>Список студентов</h2>
+
+        <div id="notification"></div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>№</th>
+                    <th>Имя</th>
+                    <th>Оценка</th>
+                    <th>Статус</th>
+                </tr>
+            </thead>
+
+            <tbody id="studentTable"></tbody>
+        </table>
+
+        <h2>Статистика</h2>
+        <div id="statistics"></div>
+
+        <h2>Сообщения об успеваемости</h2>
+        <div id="messages"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

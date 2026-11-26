@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Электронный журнал</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Электронный журнал</h1>
+
+    <!-- Панель добавления студентов -->
+    <div id="controls">
+        <input id="studentName" type="text" placeholder="Имя студента">
+
+        <input id="studentGrade" type="number" placeholder="Оценка">
+
+        <button id="addStudent" type="button">Добавить в конец</button>
+
+        <button id="addStudentStart" type="button">
+            Добавить в начало
+        </button>
+    </div>
+
+    <!-- Все студенты -->
+    <section class="student-section">
+        <h2>Все студенты</h2>
+        <div id="allStudents" class="student-container"></div>
+    </section>
+
+    <!-- Успешно сдали -->
+    <section class="student-section">
+        <h2>Успешно сдали</h2>
+        <div id="passedStudents" class="student-container"></div>
+    </section>
+
+    <!-- Требуется пересдача -->
+    <section class="student-section">
+        <h2>Требуется пересдача</h2>
+
+        <div id="failedStudents" class="student-container"></div>
+
+        <button id="clearFailed" type="button">
+            Очистить список пересдачи
+        </button>
+    </section>
+
+    <!-- Массовое управление -->
+    <div class="mass-controls">
+        <button id="returnAll" type="button">
+            Вернуть всех в общий список
+        </button>
+    </div>
+
+    <!-- Уведомления -->
+    <div id="message"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,203 @@
+/* =====================================
+   1. Основные настройки
+===================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f3f6;
+    color: #222;
+    margin: 0;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h2 {
+    margin-bottom: 15px;
+}
+
+/* =====================================
+   2. Панель управления
+===================================== */
+
+#controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+input {
+    padding: 11px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    flex: 1;
+    min-width: 150px;
+}
+
+button {
+    padding: 10px 14px;
+    border: none;
+    border-radius: 6px;
+    background-color: #2878d0;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+/* =====================================
+   3. Разделы студентов
+===================================== */
+
+.student-section {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 6px #00000015;
+}
+
+.student-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    min-height: 65px;
+    align-items: flex-start;
+}
+
+/* =====================================
+   4. Карточки студентов
+===================================== */
+
+.student-card {
+    width: 250px;
+    padding: 15px;
+    border-radius: 8px;
+    background-color: #f8fafc;
+    border: 2px solid #ddd;
+}
+
+.student-card h3 {
+    margin-top: 0;
+}
+
+.student-card p {
+    margin: 8px 0;
+}
+
+/* =====================================
+   5. Цвета успеваемости
+===================================== */
+
+.student-card.passed {
+    border-color: #16a34a;
+    background-color: #e5f8e9;
+}
+
+.student-card.failed {
+    border-color: #dc2626;
+    background-color: #ffe5e5;
+}
+
+/* =====================================
+   6. Кнопки карточек
+===================================== */
+
+.card-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 12px;
+}
+
+.card-buttons button {
+    font-size: 12px;
+    padding: 8px;
+}
+
+.edit-button {
+    background-color: #eab308;
+    color: #222;
+}
+
+.copy-button {
+    background-color: #7c3aed;
+}
+
+.delete-button {
+    background-color: #dc2626;
+}
+
+.order-button {
+    background-color: #64748b;
+}
+
+.return-button {
+    background-color: #0891b2;
+}
+
+/* =====================================
+   7. Форма редактирования
+===================================== */
+
+.edit-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 250px;
+    padding: 15px;
+    background-color: #e0e7ff;
+    border: 2px solid #6366f1;
+    border-radius: 8px;
+}
+
+/* =====================================
+   8. Массовое управление
+===================================== */
+
+.mass-controls {
+    margin-bottom: 20px;
+}
+
+#clearFailed {
+    background-color: #dc2626;
+    margin-top: 15px;
+}
+
+#returnAll {
+    background-color: #0891b2;
+}
+
+/* =====================================
+   9. Уведомления
+===================================== */
+
+#message {
+    margin-top: 20px;
+}
+
+.notification {
+    background-color: #dbeafe;
+    color: #1e40af;
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+}
+
+.empty-message {
+    color: #777;
+    font-style: italic;
+    margin: 10px 0;
+}

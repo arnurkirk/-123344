@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Электронный журнал студентов</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Электронный журнал студентов</h1>
+
+        <!-- Добавление студента -->
+        <h2>Добавление студента</h2>
+
+        <form id="studentForm">
+            <input type="text" id="studentName" placeholder="Имя студента" required>
+            <input type="number" id="studentAge" placeholder="Возраст" min="1" required>
+            <input type="text" id="studentGroup" placeholder="Группа" required>
+            <input type="number" id="studentGrade" placeholder="Оценка от 0 до 100" min="0" max="100" required>
+
+            <button type="submit">Добавить студента</button>
+        </form>
+
+        <!-- Поиск студента -->
+        <h2>Поиск студента</h2>
+
+        <input type="text" id="searchInput" placeholder="Введите имя студента">
+
+        <div id="searchResult"></div>
+
+        <!-- Таблица студентов -->
+        <h2>Список студентов</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>№</th>
+                    <th>Имя</th>
+                    <th>Возраст</th>
+                    <th>Группа</th>
+                    <th>Оценка</th>
+                    <th>Успеваемость</th>
+                    <th>Действия</th>
+                </tr>
+            </thead>
+
+            <tbody id="studentTable"></tbody>
+        </table>
+
+        <!-- Назначение оценки -->
+        <h2>Назначение оценки преподавателем</h2>
+
+        <form id="teacherForm">
+            <select id="teacherSelect">
+                <option value="0">Анна — JavaScript</option>
+                <option value="1">Дмитрий — HTML и CSS</option>
+            </select>
+
+            <select id="teacherStudent"></select>
+
+            <input
+                type="number"
+                id="teacherGrade"
+                placeholder="Новая оценка"
+                min="0"
+                max="100"
+                required
+            >
+
+            <button type="submit">Назначить оценку</button>
+        </form>
+
+        <!-- Преподаватели -->
+        <h2>Преподаватели</h2>
+        <div id="teacherList"></div>
+
+        <!-- Статистика -->
+        <h2>Статистика журнала</h2>
+        <div id="statistics"></div>
+
+        <!-- Не сдали -->
+        <h2>Студенты с задолженностью</h2>
+        <div id="failedStudents"></div>
+
+        <!-- Уведомления -->
+        <div id="notification"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

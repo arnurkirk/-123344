@@ -1,0 +1,219 @@
+/* =====================================
+   1. Основные настройки
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f2f5;
+    color: #222;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* =====================================
+   2. Заголовок
+===================================== */
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #263b68;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #666;
+}
+
+/* =====================================
+   3. Панели
+===================================== */
+
+.panel {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+.panel h2 {
+    color: #263b68;
+    margin-bottom: 20px;
+}
+
+/* =====================================
+   4. Кнопки
+===================================== */
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+button {
+    background: #3156a3;
+    color: white;
+    border: none;
+    padding: 12px 17px;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #203d7b;
+}
+
+button:disabled {
+    background: #999;
+    cursor: not-allowed;
+}
+
+/* =====================================
+   5. Состояния Promise
+===================================== */
+
+.status {
+    display: inline-block;
+    padding: 9px 13px;
+    border-radius: 7px;
+    margin-top: 10px;
+    font-weight: bold;
+    background: #eee;
+    color: #555;
+}
+
+.loading {
+    background: #fff1cc;
+    color: #986500;
+}
+
+.success {
+    background: #e1f5e7;
+    color: #18733a;
+}
+
+.error {
+    background: #ffe5e5;
+    color: #b42318;
+}
+
+#loadingStatus {
+    display: block;
+    margin-top: 18px;
+}
+
+#errorMessage {
+    margin-top: 12px;
+    color: #b42318;
+}
+
+#attemptInfo {
+    margin-top: 12px;
+    color: #555;
+}
+
+/* =====================================
+   6. Статусы запросов
+===================================== */
+
+.status-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.status-card {
+    padding: 18px;
+    background: #f7f8fa;
+    border: 1px solid #ddd;
+    border-radius: 9px;
+}
+
+.status-card h3 {
+    color: #263b68;
+    margin-bottom: 8px;
+}
+
+/* =====================================
+   7. Списки данных
+===================================== */
+
+.data-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.data-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-left: 5px solid #3156a3;
+    padding: 17px;
+    border-radius: 8px;
+}
+
+.data-card h3 {
+    color: #263b68;
+    margin-bottom: 10px;
+    font-size: 17px;
+}
+
+.data-card p {
+    color: #555;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+/* =====================================
+   8. Результаты Promise
+===================================== */
+
+#promiseResult,
+#settledResult {
+    margin-top: 15px;
+    line-height: 1.6;
+}
+
+#settledResult p {
+    padding: 8px;
+    margin-top: 8px;
+    border-radius: 6px;
+}
+
+/* =====================================
+   9. Адаптация
+===================================== */
+
+@media (max-width: 700px) {
+    body {
+        padding: 15px 10px;
+    }
+
+    .panel {
+        padding: 18px;
+    }
+
+    .status-grid {
+        grid-template-columns: 1fr;
+    }
+
+    button {
+        width: 100%;
+    }
+}

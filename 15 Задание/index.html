@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Электронный журнал — XMLHttpRequest</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Электронный журнал</h1>
+            <p>Работа с HTTP-запросами XMLHttpRequest</p>
+        </header>
+
+        <!-- =====================================
+             1. Управление журналом
+        ====================================== -->
+
+        <section class="panel">
+            <h2>Управление студентами</h2>
+
+            <button id="loadButton">Загрузить студентов</button>
+            <button id="retryButton">Повторить запрос</button>
+
+            <form id="studentForm">
+                <h3>Добавить студента</h3>
+
+                <input
+                    type="text"
+                    id="studentName"
+                    placeholder="Имя студента"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="studentEmail"
+                    placeholder="Email студента"
+                    required
+                >
+
+                <button type="submit" id="addButton">
+                    Добавить студента
+                </button>
+            </form>
+
+            <p id="message">Готово к работе.</p>
+        </section>
+
+        <!-- =====================================
+             2. Индикатор загрузки
+        ====================================== -->
+
+        <section class="panel">
+            <h2>Загрузка данных</h2>
+
+            <progress id="progressBar" value="0" max="100" hidden></progress>
+
+            <p id="progressText">Ожидание запроса...</p>
+        </section>
+
+        <!-- =====================================
+             3. Список студентов
+        ====================================== -->
+
+        <section class="panel">
+            <h2>Список студентов</h2>
+
+            <div id="studentList" class="student-list"></div>
+        </section>
+
+        <!-- =====================================
+             4. Подробная информация
+        ====================================== -->
+
+        <section class="panel" id="detailsPanel" hidden>
+            <h2>Подробная информация</h2>
+
+            <div id="studentDetails"></div>
+
+            <button id="closeDetailsButton">Закрыть</button>
+        </section>
+
+        <!-- =====================================
+             5. Форма редактирования
+        ====================================== -->
+
+        <section class="panel" id="editPanel" hidden>
+            <h2>Редактирование студента</h2>
+
+            <form id="editForm">
+
+                <input type="text" id="editName" required>
+
+                <input type="email" id="editEmail" required>
+
+                <button type="submit">Сохранить изменения</button>
+
+                <button type="button" id="cancelEditButton">
+                    Отмена
+                </button>
+
+            </form>
+        </section>
+
+        <!-- =====================================
+             6. Диагностика HTTP-запроса
+        ====================================== -->
+
+        <section class="panel diagnostics">
+            <h2>Диагностика HTTP-запроса</h2>
+
+            <div class="diagnostic-item">
+                <span>Состояние запроса:</span>
+                <strong id="requestState">0 — UNSENT</strong>
+            </div>
+
+            <div class="diagnostic-item">
+                <span>HTTP-статус:</span>
+                <strong id="httpStatus">Не выполнен</strong>
+            </div>
+
+            <div class="diagnostic-item">
+                <span>Время выполнения:</span>
+                <strong id="requestTime">0 мс</strong>
+            </div>
+
+            <h3>История состояний</h3>
+
+            <ul id="stateHistory"></ul>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
